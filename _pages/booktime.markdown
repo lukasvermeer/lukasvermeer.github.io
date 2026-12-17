@@ -7,7 +7,6 @@ header:
   teaser_alt: Lukas Vermeer on stage at Growth Marketing Summit in Frankfurt, 2019.
 ---
 
-<!-- Calendly inline widget begin -->
-<div class="calendly-inline-widget" data-url="https://calendly.com/d/d4g-9nw-4qd?text_color=343434&primary_color=343434" style="min-width:320px;height:630px;"></div>
-<script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
-<!-- Calendly inline widget end -->
+<!-- Google Calendar Appointment Scheduling begin -->
+<iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3OrXgwClqQphUwyrabtmCyQwWUwBpVk7QznYD9_rfBn7GOmqSitP3vjNi7DEnOmntXSIOMEpoJ?gv=true" style="border: 0" width="100%" height="700" frameborder="0"></iframe>
+<!-- end Google Calendar Appointment Scheduling -->
