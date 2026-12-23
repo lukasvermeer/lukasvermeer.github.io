@@ -5,8 +5,6 @@ categories: [product management, statistics, experiments]
 tags: [ab testing, statistical power, amateur mistakes, experimental design, product experiments]
 ---
 
-# The amateur golfer mistake
-
 An experiment comes back flat. No significant difference, nothing to ship. The tempting conclusion is that the idea doesn't work. But very often, all we have actually learned is that we could not tell. This is a story about why that happens, and how to avoid it. It is intended to explain the risks of testing ideas that are too small to make a measurable impact.
 
 ## A story about a golfer and a hole
