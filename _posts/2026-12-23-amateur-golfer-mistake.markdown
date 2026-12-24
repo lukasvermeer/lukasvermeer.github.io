@@ -41,9 +41,9 @@ The strategy described above can also be applied in online experimentation. When
 
 This might mean we take a bit more risk also to have a negative impact. We consider that the cost of learning. Better to have negative detectable impact than to have no detectable impact at all, because the former gives us many more opportunities to learn. That cost can also be kept in check. Guardrail metrics and automated circuit breakers exist precisely so that we can [stop an experiment that is doing real harm](https://www.lukasvermeer.nl/publications/2026/07/27/better-safe-than-significant.html) early. A safety net is what makes it reasonable to swing harder.
 
-### How to avoid the amateur golfer mistake
+## How to avoid the amateur golfer mistake
 
-Swing for the fences. Aim for the moon. Go big or go home. Or at the very least: do those things before you bother with trying to optimise the smaller things.
+Swing for the fences. Aim for the moon. Go big or go home. MAKE IT BIGGER. Or at the very least: do those things before you bother with trying to optimise the smaller things.
 
 - Experiment with hiding an element entirely before you spend time trying to improve it.
 - Experiment with reversing the order of a list before you apply fancy machine learning.
@@ -56,15 +56,15 @@ The biggest risk isn't changing customer behaviour for the worse. Much worse is 
 
 Ironically, bigger changes like the ones suggested above are often easier and quicker to implement than so-called (micro-)optimisations. It is easier to hide an element than to improve it; easier to reverse a list than to implement machine learning.
 
-### "But then we won't know what caused it"
+## "But then we won't know what caused it"
 
 A fair objection: if a big change moves the needle, we cannot tell which part of it did the work. That is true, and it is fine. A big swing answers a different, earlier question: *does this area matter at all?* If hiding an element entirely changes nothing, then polishing it is unlikely to change much either, and we have saved ourselves a lot of effort. If hiding it has a large effect, in either direction, we now know the element matters, and we have earned the right to break the change down into smaller, more targeted experiments. First find out whether you are on the right green; then worry about reading the slope.
 
 This is closely related to the idea of testing your [riskiest assumption](https://hackernoon.com/the-mvp-is-dead-long-live-the-rat-233d5d16ab02) first. Deliberately avoiding the amateur golfer mistake thus helps us learn faster and better.
 
-## Why a story?
+## Why (again) a story?
 
-A flat result is an awkward thing to talk about. The team put in the work, the idea seemed sensible, and the dashboard says nothing happened. It is easy for that conversation to turn into a verdict on the idea, or on the people who had it.
+Similar to [previous](https://www.lukasvermeer.nl/publications/2022/11/15/pancakes-and-experimentation.html) [stories](https://www.lukasvermeer.nl/publications/2026/07/18/the-boy-who-cried-type-i-and-type-ii-errors.html) I've [shared](https://www.lukasvermeer.nl/publications/2026/07/27/better-safe-than-significant.html), this one is intended as a mnemonic device as well as a shared cultural artifact. A flat result is an awkward thing to talk about. The team put in the work, the idea seemed sensible, and the dashboard says nothing happened. It is easy for that conversation to turn into a verdict on the idea, or on the people who had it.
 
 The golf story offers a gentler and more useful question: *did we miss the hole, or did we leave it short?* The first means our hypothesis was wrong. The second means our test was too timid to tell us anything either way. Those call for very different next steps, and having a shared picture for the difference makes it easier to ask which one happened without anyone feeling foolish.
 
@@ -72,4 +72,4 @@ Never up, never in.
 
 ---
 
-*I think I first heard a short version of this story from David Vismans at an internal event for product owners at Booking.com. The above is not intended as unsolicited golfing advice from someone who does not actually play golf. It is intended as a helpful metaphor, not as a practical sports recommendation for improving your game.*
+*I first heard a short version of this story from David Vismans at an internal event for product owners at Booking.com. The above is not intended as unsolicited golfing advice from someone who does not actually play golf. It is intended as a helpful metaphor, not as a practical sports recommendation for improving your game.*
