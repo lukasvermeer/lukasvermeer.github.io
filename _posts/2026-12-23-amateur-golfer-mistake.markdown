@@ -54,11 +54,11 @@ Make sure you are not spending time rearranging the deckchairs on the Titanic.
 
 The biggest risk isn't changing customer behaviour for the worse. Much worse is having no measurable impact and learning nothing as a result. Being back to square one, minus the opportunity cost.
 
-Ironically, bigger changes like the ones suggested above are often easier and quicker to implement than so-called (micro-)optimisations. It is easier to hide an element than to improve it; easier to reverse a list than to implement machine learning.
+Ironically, gutsy, low-effort changes like the ones suggested above are often easier and quicker to implement than so-called (micro-)optimisations. It is easier to hide an element than to improve it; easier to reverse a list than to implement machine learning.
 
 ## "But then we won't know what caused it"
 
-A fair objection: if a big change moves the needle, we cannot tell which part of it did the work. That is true, and it is fine. A big swing answers a different, earlier question: *does this area matter at all?* If hiding an element entirely changes nothing, then polishing it is unlikely to change much either, and we have saved ourselves a lot of effort. If hiding it has a large effect, in either direction, we now know the element matters, and we have earned the right to break the change down into smaller, more targeted experiments. First find out whether you are on the right green; then worry about reading the slope.
+A fair objection: if a gutsy, low-effort change moves the needle, we cannot tell which part of it did the work. That is true, and it is fine. A big swing answers a different, earlier question: *does this area matter at all?* If hiding an element entirely changes nothing, then polishing it is unlikely to change much either, and we have saved ourselves a lot of effort. If hiding it has a large effect, in either direction, we now know the element matters, and we have earned the right to break the change down into smaller, more targeted experiments. First find out whether you are on the right green; then worry about reading the slope.
 
 This is closely related to the idea of testing your [riskiest assumption](https://hackernoon.com/the-mvp-is-dead-long-live-the-rat-233d5d16ab02) first. Deliberately avoiding the amateur golfer mistake thus helps us learn faster and better.
 
@@ -72,4 +72,4 @@ Never up, never in.
 
 ---
 
-*I first heard a short version of this story from David Vismans at an internal event for product owners at Booking.com. The above is not intended as unsolicited golfing advice from someone who does not actually play golf. It is intended as a helpful metaphor, not as a practical sports recommendation for improving your game.*
+*I first heard a short version of this story from David Vismans at an internal event for product owners at Booking.com. The above is not intended as unsolicited golfing advice from someone who does not actually play golf. It is intended as a helpful metaphor, not as a practical sports recommendation for improving your game. (Thanks to Erin Weigel for the feedback on the terminology!)*
