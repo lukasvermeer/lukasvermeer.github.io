@@ -1,8 +1,18 @@
 ---
 title: "The Amateur Golfer Mistake"
 date: 2026-12-23
-categories: [product management, statistics, experiments]
-tags: [ab testing, statistical power, amateur mistakes, experimental design, product experiments]
+tags:
+- Experimentation
+- Statistics
+- Storytelling
+header:
+  image: assets/2026-12-23-amateur-golfer-mistake.webp
+  overlay_image: assets/2026-12-23-amateur-golfer-mistake.webp
+  overlay_filter: 0.8
+  teaser: assets/2026-12-23-amateur-golfer-mistake.webp
+  alt: 'A detailed shot of a golf course. The green with a hole nd flag in the foreground; a golfcart, boy playing golf and the ocean in the background.'
+  teaser_alt: 'A detailed shot of a golf course. The green with a hole nd flag in the foreground; a golfcart, boy playing golf and the ocean in the background.'
+excerpt: A flat A/B test might mean you left the putt short, not that the idea missed the hole. Swing bigger than feels necessary, especially on the first try.
 ---
 
 An experiment comes back flat. No significant difference, nothing to ship. The tempting conclusion is that the idea doesn't work. But very often, all we have actually learned is that we could not tell. This is a story about why that happens, and how to avoid it. It is intended to explain the risks of testing ideas that are too small to make a measurable impact.
